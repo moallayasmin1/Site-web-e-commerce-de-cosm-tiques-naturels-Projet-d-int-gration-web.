@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "serum-eclat-vitamine-c",
+    "name": "Sérum Éclat Vitamine C & Néroli",
+    "category": "Sérums",
+    "price": 48,
+    "unit": "TND",
+    "image": "../assets/images/serum-vitamine-c.webp",
+    "shortDescription": "Illumine le teint et lisse le grain de peau grâce à la vitamine C d'origine naturelle.",
+    "description": "Formulé à base d'hydrolat de fleur d'oranger bio et d'extrait d'acérola riche en vitamine C naturelle, ce sérum léger redonne de l'éclat aux peaux ternes sans effet collant."
+  },
+  {
+    "id": "serum-acide-hyaluronique-rose",
+    "name": "Sérum Hydratant Acide Hyaluronique & Rose",
+    "category": "Sérums",
+    "price": 52,
+    "unit": "TND",
+    "image": "../assets/images/serum-rose.jpg",
+    "shortDescription": "Repulpe intensément et maintient l'hydratation tout au long de la journée.",
+    "description": "Un concentré d'acide hyaluronique botanique et d'eau florale de rose de Damas pour apaiser les tiraillements et restaurer la souplesse cutanée."
+  },
+  {
+    "id": "creme-riche-karite-calendula",
+    "name": "Crème Riche Karité Bio & Calendula",
+    "category": "Crèmes",
+    "price": 39,
+    "unit": "TND",
+    "image": "../assets/images/creme-karite.webp",
+    "shortDescription": "Nourrit en profondeur et apaise les peaux sèches à sensibles.",
+    "description": "Enrichie en beurre de karité non raffiné issu du commerce équitable et en macérât huileux de calendula, cette crème enveloppe la peau d'un confort durable."
+  },
+  {
+    "id": "gel-creme-the-vert-aloevera",
+    "name": "Gel-Crème Léger Thé Vert & Aloe Vera",
+    "category": "Crèmes",
+    "price": 36,
+    "unit": "TND",
+    "image": "../assets/images/creme-aloe.avif",
+    "shortDescription": "Hydrate avec fraîcheur et rééquilibre les peaux mixtes.",
+    "description": "Sa texture gel-crème aérienne associe le jus d'aloe vera frais au thé vert antioxydant pour hydrater sans alourdir."
+  },
+  {
+    "id": "huile-seche-argan-amande",
+    "name": "Huile Sèche Corps Argan & Amande Douce",
+    "category": "Corps",
+    "price": 44,
+    "unit": "TND",
+    "image": "../assets/images/huile-corps.avif",
+    "shortDescription": "Satine la peau et prévient le dessèchement après la douche.",
+    "description": "Un élixir végétal pressé à froid associant l'huile d'argan et l'huile d'amande douce pour laisser la peau souple, douce et délicatement parfumée."
+  },
+  {
+    "id": "baume-fondant-miel-avoine",
+    "name": "Baume Fondant Corps Miel & Avoine",
+    "category": "Corps",
+    "price": 41,
+    "unit": "TND",
+    "image": "../assets/images/baume-corps.avif",
+    "shortDescription": "Répare les zones rugueuses et calme les sensations d'inconfort.",
+    "description": "Un baume onctueux au miel doux et à l'avoine colloïdale conçu pour réconforter les peaux sèches, notamment sur les coudes, jambes et mains."
+  },
+  {
+    "id": "huile-capillaire-romarin-ricin",
+    "name": "Huile Fortifiante Cheveux Romarin & Ricin",
+    "category": "Cheveux",
+    "price": 34,
+    "unit": "TND",
+    "image": "../assets/images/huile-cheveux.avif",
+    "shortDescription": "Fortifie les longueurs et stimule la vitalité du cuir chevelu.",
+    "description": "Soin pré-shampoing ou bain d'huile associant l'huile de ricin et l'huile essentielle de romarin pour apporter force et brillance aux cheveux fragilisés."
+  },
+  {
+    "id": "masque-capillaire-karite-brocoli",
+    "name": "Masque Nourrissant Karité & Huile de Brocoli",
+    "category": "Cheveux",
+    "price": 38,
+    "unit": "TND",
+    "image": "../assets/images/masque-cheveux.avif",
+    "shortDescription": "Démêle, discipline les frisottis et redonne de la brillance naturelle.",
+    "description": "Alternative naturelle aux silicones, l'huile de graines de brocoli et le karité gainent la fibre capillaire et facilitent le coiffage."
+  }
+]
