@@ -1,0 +1,36 @@
+/* Notifications. La zone .toast-region (aria-live="polite") est présente dans le
+   HTML de chaque page dès le chargement : c'est ce qui permet aux lecteurs
+   d'écran d'annoncer les messages ajoutés ensuite par notify() (js/modules/notifications.js).
+   Variante : .toast--error */
+.toast-region {
+  position: fixed;
+  inset-inline: var(--space-3);
+  inset-block-end: var(--space-3);
+  z-index: var(--z-toast);
+  display: grid;
+  gap: var(--space-2);
+  pointer-events: none;
+
+  @media (min-width: 48rem) {
+    inset-inline-start: auto;
+    inline-size: 24rem;
+  }
+}
+
+.toast {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-inline-start: 6px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  box-shadow: var(--shadow-md);
+  pointer-events: auto;
+  animation: toast-in var(--duration-base) var(--ease);
+}
+
+.toast--error { border-inline-start-color: var(--color-danger); }
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(0.5rem); }
+}

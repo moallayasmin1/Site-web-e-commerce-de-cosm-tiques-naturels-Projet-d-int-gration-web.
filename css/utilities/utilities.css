@@ -1,0 +1,21 @@
+/* Utilitaires : couche la plus forte, donc réservée à des règles à usage unique. */
+
+/* Masqué visuellement mais lu par les lecteurs d'écran. */
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] { display: none; }
+
+.text-center { text-align: center; }
+
+/* Espacement vertical entre enfants directs. --stack-space règle l'intervalle. */
+.stack > * + * { margin-block-start: var(--stack-space, var(--space-3)); }

@@ -1,0 +1,11 @@
+/* Icônes SVG du sprite assets/icons/sprite.svg : traits qui prennent la couleur du texte. */
+.icon {
+  flex: none;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

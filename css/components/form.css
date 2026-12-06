@@ -1,0 +1,51 @@
+/* Formulaire. Structure d'un champ :
+   .form-field > label.form-field__label + .form-field__control + .form-field__hint + .form-field__error
+   État d'erreur : .form-field--invalid (posé par js/modules/form-validation.js, Islem)
+   Le message d'erreur est du TEXTE : l'erreur ne repose jamais sur la couleur seule. */
+.form {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.form-field {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.form-field__label { font-weight: 600; }
+
+.form-field__control {
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-raised);
+  transition: border-color var(--duration-fast) var(--ease);
+
+  &:hover { border-color: var(--color-text); }
+}
+
+textarea.form-field__control {
+  min-block-size: 8rem;
+  resize: vertical;
+}
+
+.form-field__hint {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.form-field__error {
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  font-weight: 600;
+
+  &:empty { display: none; }
+}
+
+.form-field--invalid .form-field__control {
+  border-color: var(--color-danger);
+}
+
+.form__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

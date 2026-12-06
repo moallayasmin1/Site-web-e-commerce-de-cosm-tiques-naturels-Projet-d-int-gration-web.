@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique – GlowCare</title>
+  <meta name="description" content="Découvrez les cosmétiques naturels GlowCare : sérums, crèmes, soins corps et cheveux.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <script src="../js/init.js"></script>
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ===== EN-TÊTE COMMUN : à copier à l'identique dans les 5 pages (seul aria-current change) ===== -->
+  <header class="header">
+    <div class="header__inner container">
+      <a class="header__brand" href="../index.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#leaf"/></svg>GlowCare</a>
+
+      <button class="icon-button header__menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon menu-toggle__open" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#menu"/></svg>
+        <svg class="icon menu-toggle__close" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#close"/></svg>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="../index.html">Accueil</a></li>
+          <li><a class="nav__link" href="catalogue.html" aria-current="page">Boutique</a></li>
+          <li><a class="nav__link" href="about.html">À propos</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+          <li class="nav__item--theme">
+            <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+              <svg class="icon theme-toggle__moon" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#moon"/></svg>
+              <svg class="icon theme-toggle__sun" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#sun"/></svg>
+              <span class="visually-hidden">Mode sombre</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="container section">
+      <h1>Boutique</h1>
+      <!-- Khadija : remplacer ce bloc par le contenu de la page. Contenu attendu :
+        <li>Grille de 8 produits (.product-list)</li>
+        <li>Catégories, recherche, filtres, favoris</li>
+      -->
+      <p>Page en cours de développement.</p>
+    </div>
+  </main>
+
+  <!-- ===== PIED DE PAGE COMMUN : à copier à l'identique dans les 5 pages ===== -->
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div>
+        <p class="footer__logo">GlowCare</p>
+        <p>Cosmétiques naturels et soins de la peau. Site fictif réalisé dans le cadre d'un projet universitaire.</p>
+      </div>
+      <nav aria-label="Liens du pied de page">
+        <h2 class="footer__title">Explorer</h2>
+        <ul class="footer__list">
+            <li><a class="footer__link" href="../index.html">Accueil</a></li>
+            <li><a class="footer__link" href="catalogue.html">Boutique</a></li>
+            <li><a class="footer__link" href="about.html">À propos</a></li>
+            <li><a class="footer__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title">Écrire à l'équipe</h2>
+        <p><a class="footer__link" href="mailto:contact@glowcare.example">contact@glowcare.example</a></p>
+      </div>
+      <p class="footer__legal">© 2026 GlowCare · Projet universitaire fictif, aucun achat possible.</p>
+    </div>
+  </footer>
+
+  <!-- Zone d'annonce des notifications (aria-live) : présente dès le chargement -->
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* Carte produit.
+   Le conteneur de requête est le <li class="product-list__item"> : la carte passe
+   en disposition horizontale quand SON conteneur dépasse 28 rem, quelle que
+   soit la largeur de l'écran (Container Query). */
+.product-list {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-list__item { container-type: inline-size; }
+
+.product-card {
+  position: relative;
+  display: grid;
+  gap: var(--space-3);
+  overflow: clip;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--duration-base) var(--ease),
+    box-shadow var(--duration-base) var(--ease);
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+  }
+
+  @container (min-width: 28rem) {
+    grid-template-columns: 40% 1fr;
+    align-items: stretch;
+  }
+}
+
+.product-card__media {
+  aspect-ratio: 4 / 5;
+  background: var(--color-surface);
+}
+
+.product-card__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.product-card__body {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  padding-block-start: 0;
+
+  @container (min-width: 28rem) {
+    padding-block-start: var(--space-3);
+  }
+}
+
+.product-card__title {
+  font-size: var(--text-lg);
+}
+
+/* Le lien du titre couvre toute la carte (zone cliquable large, un seul lien). */
+.product-card__link {
+  color: var(--color-text);
+  text-decoration: none;
+
+  &::after { content: ""; position: absolute; inset: 0; }
+}
+
+.product-card__category {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.product-card__price { font-weight: 700; }
+
+/* Bouton favori (comportement : js/modules/favorites.js, Khadija). */
+.product-card__favorite {
+  position: absolute;
+  inset-block-start: var(--space-2);
+  inset-inline-end: var(--space-2);
+  z-index: 1;
+  background: var(--color-surface-raised);
+  border-color: var(--color-border);
+
+  &[aria-pressed="true"] .icon { fill: currentColor; }
+}

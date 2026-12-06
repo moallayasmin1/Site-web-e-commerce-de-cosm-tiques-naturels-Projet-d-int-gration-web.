@@ -1,0 +1,35 @@
+/* ==========================================================================
+   GlowCare — point d'entrée CSS (propriétaire : Yasmin)
+   Les @import sont TOUS écrits ici dès le départ : personne d'autre n'a
+   besoin de modifier ce fichier. Les fichiers de pages existent déjà (vides).
+   ========================================================================== */
+
+/* Ordre des couches : une couche plus basse dans la liste l'emporte sur les
+   précédentes, quelle que soit la spécificité des sélecteurs. */
+@layer reset, tokens, base, layout, components, pages, utilities;
+
+@import url("base/reset.css") layer(reset);
+@import url("abstracts/tokens.css") layer(tokens);
+@import url("base/typography.css") layer(base);
+@import url("base/accessibility.css") layer(base);
+
+@import url("layout/container.css") layer(layout);
+@import url("layout/header.css") layer(layout);
+@import url("layout/footer.css") layer(layout);
+@import url("layout/grid.css") layer(layout);
+
+@import url("components/icon.css") layer(components);
+@import url("components/button.css") layer(components);
+@import url("components/menu-toggle.css") layer(components);
+@import url("components/badge.css") layer(components);
+@import url("components/product-card.css") layer(components);
+@import url("components/form.css") layer(components);
+@import url("components/toast.css") layer(components);
+
+@import url("pages/home.css") layer(pages);
+@import url("pages/about.css") layer(pages);
+@import url("pages/catalogue.css") layer(pages);
+@import url("pages/detail.css") layer(pages);
+@import url("pages/contact.css") layer(pages);
+
+@import url("utilities/utilities.css") layer(utilities);

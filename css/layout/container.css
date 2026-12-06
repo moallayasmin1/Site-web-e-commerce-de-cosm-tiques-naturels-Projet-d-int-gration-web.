@@ -1,0 +1,14 @@
+/* Conteneur centré à largeur maximale, marges latérales fluides. */
+.container {
+  inline-size: min(100% - 2 * var(--space-3), var(--container-max));
+  margin-inline: auto;
+}
+
+/* Bande verticale d'une page ; --surface change le fond. */
+.section {
+  padding-block: var(--space-6);
+
+  @media (min-width: 48rem) { padding-block: var(--space-7); }
+}
+
+.section--surface { background: var(--color-surface); }

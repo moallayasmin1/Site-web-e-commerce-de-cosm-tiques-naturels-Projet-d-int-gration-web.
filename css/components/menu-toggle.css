@@ -1,0 +1,20 @@
+/* Bouton du menu mobile (js/modules/menu.js).
+   Ces règles sont dans la couche « components » car .icon-button (même couche)
+   définit déjà `display` : une règle de la couche « layout » perdrait. */
+
+/* N'existe que si JavaScript tourne (classe .js posée par js/init.js) : sans JS,
+   la navigation reste simplement visible. */
+.header__menu-toggle { display: none; }
+.js .header__menu-toggle { display: inline-grid; }
+
+.menu-toggle__close { display: none; }
+
+.header__menu-toggle[aria-expanded="true"] {
+  .menu-toggle__open { display: none; }
+  .menu-toggle__close { display: block; }
+}
+
+/* Dès 48 rem la navigation est toujours visible : le bouton disparaît. */
+@media (min-width: 48rem) {
+  .js .header__menu-toggle { display: none; }
+}

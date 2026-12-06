@@ -1,0 +1,53 @@
+/* Pied de page : une colonne sur mobile, trois colonnes dès 48 rem (Grid). */
+.footer {
+  margin-block-start: var(--space-7);
+  background: var(--color-inverse-bg);
+  color: var(--color-on-inverse);
+}
+
+.footer__inner {
+  display: grid;
+  gap: var(--space-5);
+  padding-block: var(--space-6);
+
+  @media (min-width: 48rem) {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+
+.footer__logo {
+  margin-block-end: var(--space-2);
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.footer__title {
+  margin-block-end: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.footer__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  color: var(--color-on-inverse);
+
+  &:hover { color: var(--gold-400); }
+  &:focus-visible { outline-color: var(--gold-400); }
+}
+
+.footer__legal {
+  grid-column: 1 / -1;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid rgb(245 240 230 / 0.25);
+  font-size: var(--text-sm);
+}

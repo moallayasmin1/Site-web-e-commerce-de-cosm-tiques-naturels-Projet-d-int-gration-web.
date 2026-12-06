@@ -1,0 +1,8 @@
+/* Grilles partagées. Propriétaire : Khadija (ajouts via Pull Request).
+   .grid : colonnes automatiques. --grid-min règle la largeur minimale d'une colonne.
+   Exemple : <ul class="grid" style="--grid-min: 14rem"> */
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min, 16rem)), 1fr));
+}

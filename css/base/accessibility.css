@@ -1,0 +1,38 @@
+/* Focus visible : contour épais et contrasté, décalé pour ne pas être masqué. */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* En-tête collant : les ancres et le focus ne passent jamais dessous. */
+html { scroll-padding-top: calc(var(--header-height) + 1rem); }
+
+/* Le <main> reçoit le focus via le lien d'évitement : pas de contour inutile. */
+main:focus { outline: none; }
+
+/* Lien d'évitement : invisible jusqu'à la prise de focus. */
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space-3);
+  inset-block-start: var(--space-3);
+  z-index: calc(var(--z-header) + 1);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 600;
+  transform: translateY(-200%);
+
+  &:focus { transform: none; }
+}
+
+/* Mouvement réduit : on supprime les animations pour les personnes qui le demandent.
+   !important est volontaire ici : cette préférence doit toujours gagner. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
