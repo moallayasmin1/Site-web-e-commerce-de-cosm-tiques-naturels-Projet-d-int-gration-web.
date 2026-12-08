@@ -12,7 +12,7 @@ export async function loadProducts() {
   return data;
 }
 
-function formatPrice(price, unit = '€') {
+export function formatPrice(price, unit = '€') {
   return `${Number(price).toFixed(2).replace('.', ',')} ${unit}`;
 }
 
