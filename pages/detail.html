@@ -9,6 +9,7 @@
   <script src="../js/init.js"></script>
   <link rel="stylesheet" href="../css/main.css">
   <script type="module" src="../js/main.js"></script>
+  <script type="module" src="../js/modules/detail.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu principal</a>
@@ -44,11 +45,79 @@
 
   <main id="contenu" tabindex="-1">
     <div class="container section">
-      <h1>Détail produit</h1>
-      <!-- Islem : remplacer ce bloc par le contenu de la page. Contenu attendu :
-        <li>Image, nom, prix, description, ingrédients, conseils</li>
-      -->
-      <p>Page en cours de développement.</p>
+      <nav class="detail-breadcrumb" aria-label="Fil d'Ariane">
+        <ol class="detail-breadcrumb__list">
+          <li class="detail-breadcrumb__item"><a class="detail-breadcrumb__link" href="../index.html">Accueil</a></li>
+          <li class="detail-breadcrumb__item"><a class="detail-breadcrumb__link" href="catalogue.html">Boutique</a></li>
+          <li class="detail-breadcrumb__item" aria-current="page" data-field="breadcrumb">Fiche produit</li>
+        </ol>
+      </nav>
+
+      <!-- États de la page (le JavaScript affiche celui qui convient) -->
+      <p class="detail-state" data-detail-loading role="status" hidden>Chargement de la fiche produit…</p>
+
+      <section class="detail-state" data-detail-message aria-labelledby="detail-message-title" hidden>
+        <h1 class="detail-state__title" id="detail-message-title" data-field="message-title"></h1>
+        <p class="detail-state__text" data-field="message-text"></p>
+        <a class="button" href="catalogue.html">Retour à la boutique</a>
+      </section>
+
+      <noscript>
+        <section class="detail-state">
+          <h1 class="detail-state__title">Fiche produit</h1>
+          <p class="detail-state__text">JavaScript est nécessaire pour afficher la fiche d'un produit. Vous pouvez parcourir la boutique pour en choisir un.</p>
+          <a class="button" href="catalogue.html">Retour à la boutique</a>
+        </section>
+      </noscript>
+
+      <!-- Fiche produit : squelette rempli par js/modules/detail.js (champs [data-field], [data-list]) -->
+      <article class="product-detail" data-product-detail hidden>
+        <div class="product-detail__media">
+          <img class="product-detail__image" data-field="image" width="800" height="1000" alt="">
+        </div>
+
+        <div class="product-detail__summary">
+          <p class="product-detail__category"><span class="badge badge--outline" data-field="category"></span></p>
+          <h1 class="product-detail__title" data-field="name"></h1>
+          <p class="product-detail__price" data-field="price"></p>
+          <p class="product-detail__lead" data-field="shortDescription"></p>
+          <div class="product-detail__actions">
+            <a class="button button--secondary" href="catalogue.html">Retour à la boutique</a>
+          </div>
+          <p class="product-detail__note">Site fictif réalisé pour un projet universitaire : aucun achat n'est possible.</p>
+        </div>
+
+        <div class="product-detail__sections">
+          <section class="detail-section detail-section--wide" aria-labelledby="detail-description-title">
+            <h2 class="detail-section__title" id="detail-description-title">Description</h2>
+            <p data-field="description"></p>
+          </section>
+
+          <section class="detail-section" aria-labelledby="detail-ingredients-title" data-section="ingredients" hidden>
+            <h2 class="detail-section__title" id="detail-ingredients-title">Ingrédients</h2>
+            <ul class="detail-section__list" data-list="ingredients"></ul>
+          </section>
+
+          <section class="detail-section" aria-labelledby="detail-usage-title" data-section="usage" hidden>
+            <h2 class="detail-section__title" id="detail-usage-title">Mode d'utilisation</h2>
+            <ol class="detail-section__list detail-section__list--steps" data-list="usage"></ol>
+          </section>
+
+          <section class="detail-section detail-section--wide" aria-labelledby="detail-features-title" data-section="features" hidden>
+            <h2 class="detail-section__title" id="detail-features-title">Caractéristiques et avantages</h2>
+            <div class="detail-section__columns">
+              <div data-group="features" hidden>
+                <h3 class="detail-section__subtitle">Caractéristiques</h3>
+                <dl class="spec-list" data-list="features"></dl>
+              </div>
+              <div data-group="benefits" hidden>
+                <h3 class="detail-section__subtitle">Avantages</h3>
+                <ul class="detail-section__list" data-list="benefits"></ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
     </div>
   </main>
 
