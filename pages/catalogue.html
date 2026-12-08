@@ -43,14 +43,46 @@
   </header>
 
   <main id="contenu" tabindex="-1">
-    <div class="container section">
-      <h1>Boutique</h1>
-      <!-- Khadija : remplacer ce bloc par le contenu de la page. Contenu attendu :
-        <li>Grille de 8 produits (.product-list)</li>
-        <li>Catégories, recherche, filtres, favoris</li>
-      -->
-      <p>Page en cours de développement.</p>
-    </div>
+    <section class="catalogue section" aria-labelledby="catalogue-title">
+      <div class="container">
+        <header class="catalogue__header">
+          <div>
+            <h1 id="catalogue-title" class="catalogue__title">Boutique</h1>
+            <p class="catalogue__subtitle">Soins cosmétiques formulés avec des ingrédients d'origine naturelle.</p>
+          </div>
+          <p id="catalogue-count" class="catalogue__count" aria-live="polite"></p>
+        </header>
+
+        <div class="catalogue__controls" role="region" aria-label="Recherche et filtres de produits">
+          <div class="catalogue__search">
+            <label for="catalogue-search-input" class="catalogue__label">Rechercher un produit</label>
+            <input
+              id="catalogue-search-input"
+              class="catalogue__search-input"
+              type="search"
+              placeholder="Ex. : Sérum, Karité, Rose..."
+              autocomplete="off"
+              data-catalogue-search
+            >
+          </div>
+
+          <div class="catalogue__filters" role="group" aria-label="Filtrer par catégorie">
+            <button type="button" class="catalogue__filter-btn is-active" data-category="all" aria-pressed="true">Tous</button>
+            <button type="button" class="catalogue__filter-btn" data-category="Sérums" aria-pressed="false">Sérums</button>
+            <button type="button" class="catalogue__filter-btn" data-category="Crèmes" aria-pressed="false">Crèmes</button>
+            <button type="button" class="catalogue__filter-btn" data-category="Corps" aria-pressed="false">Corps</button>
+            <button type="button" class="catalogue__filter-btn" data-category="Cheveux" aria-pressed="false">Cheveux</button>
+          </div>
+        </div>
+
+        <ul class="product-list" id="catalogue-list" data-catalogue-list></ul>
+
+        <div class="catalogue__empty" id="catalogue-empty" data-catalogue-empty hidden>
+          <p class="catalogue__empty-text">Aucun produit ne correspond à votre recherche ou à la catégorie sélectionnée.</p>
+          <button type="button" class="button" data-reset-filters>Réinitialiser les filtres</button>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ===== PIED DE PAGE COMMUN : à copier à l'identique dans les 5 pages ===== -->
