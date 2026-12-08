@@ -44,11 +44,92 @@
 
   <main id="contenu" tabindex="-1">
     <div class="container section">
-      <h1>Contact</h1>
-      <!-- Islem : remplacer ce bloc par le contenu de la page. Contenu attendu :
-        <li>Formulaire (.form) : prénom, nom, e-mail, sujet, message</li>
-      -->
-      <p>Page en cours de développement.</p>
+      <header class="contact__header">
+        <h1 class="contact__title">Contact</h1>
+        <p class="contact__intro">Une question sur un produit, un conseil de soin, un projet de partenariat ? Remplissez le formulaire ci-dessous.</p>
+      </header>
+
+      <div class="contact">
+        <aside class="contact__aside" aria-labelledby="contact-info-title">
+          <h2 class="contact__subtitle" id="contact-info-title">Bon à savoir</h2>
+          <p>GlowCare est un site fictif créé pour un projet universitaire. Le formulaire vérifie vos informations, mais <strong>aucun message n'est réellement envoyé</strong> : il n'y a pas de serveur d'envoi.</p>
+          <p>Adresse de contact de l'équipe : <a href="mailto:contact@glowcare.example">contact@glowcare.example</a></p>
+        </aside>
+
+        <section class="contact__panel" aria-labelledby="contact-form-title">
+          <h2 class="contact__subtitle" id="contact-form-title">Envoyer un message</h2>
+          <p class="contact__required-note">Les champs marqués d'un <span aria-hidden="true">*</span><span class="visually-hidden">astérisque</span> sont obligatoires.</p>
+
+          <noscript>
+            <p class="contact__noscript">JavaScript est nécessaire pour vérifier le formulaire. Vous pouvez nous écrire à <a href="mailto:contact@glowcare.example">contact@glowcare.example</a>.</p>
+          </noscript>
+
+          <form class="form" data-contact-form novalidate>
+            <div class="contact__row">
+              <div class="form-field">
+                <label class="form-field__label" for="contact-firstname">Prénom <span aria-hidden="true">*</span></label>
+                <input class="form-field__control" id="contact-firstname" name="firstname" type="text" autocomplete="given-name" maxlength="50" minlength="2" required
+                  data-validate-as="name"
+                  data-error-required="Indiquez votre prénom."
+                  data-error-minlength="Votre prénom doit contenir au moins 2 caractères."
+                  data-error-pattern="Votre prénom ne peut contenir que des lettres, des espaces, des apostrophes et des tirets."
+                  aria-describedby="contact-firstname-error">
+                <p class="form-field__error" id="contact-firstname-error"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-field__label" for="contact-lastname">Nom <span aria-hidden="true">*</span></label>
+                <input class="form-field__control" id="contact-lastname" name="lastname" type="text" autocomplete="family-name" maxlength="50" minlength="2" required
+                  data-validate-as="name"
+                  data-error-required="Indiquez votre nom."
+                  data-error-minlength="Votre nom doit contenir au moins 2 caractères."
+                  data-error-pattern="Votre nom ne peut contenir que des lettres, des espaces, des apostrophes et des tirets."
+                  aria-describedby="contact-lastname-error">
+                <p class="form-field__error" id="contact-lastname-error"></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="contact-email">Adresse e-mail <span aria-hidden="true">*</span></label>
+              <input class="form-field__control" id="contact-email" name="email" type="email" autocomplete="email" maxlength="120" required
+                data-error-required="Indiquez votre adresse e-mail."
+                data-error-email="Cette adresse e-mail semble incorrecte. Elle doit ressembler à prenom@exemple.fr."
+                aria-describedby="contact-email-hint contact-email-error">
+              <p class="form-field__hint" id="contact-email-hint">Exemple : prenom@exemple.fr</p>
+              <p class="form-field__error" id="contact-email-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="contact-subject">Sujet <span aria-hidden="true">*</span></label>
+              <input class="form-field__control" id="contact-subject" name="subject" type="text" maxlength="100" minlength="3" required
+                data-error-required="Indiquez le sujet de votre message."
+                data-error-minlength="Le sujet doit contenir au moins 3 caractères."
+                aria-describedby="contact-subject-error">
+              <p class="form-field__error" id="contact-subject-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea class="form-field__control" id="contact-message" name="message" rows="6" maxlength="1000" minlength="10" required
+                data-error-required="Écrivez votre message."
+                data-error-minlength="Votre message doit contenir au moins 10 caractères."
+                aria-describedby="contact-message-hint contact-message-error"></textarea>
+              <p class="form-field__hint" id="contact-message-hint">10 caractères minimum, 1 000 maximum.</p>
+              <p class="form-field__error" id="contact-message-error"></p>
+            </div>
+
+            <div class="form__actions">
+              <button class="button" type="submit">Valider le message</button>
+            </div>
+
+            <!-- Affiché après une validation réussie : confirme que RIEN n'a été envoyé -->
+            <div class="contact__status" data-contact-status hidden>
+              <h3 class="contact__status-title">Formulaire valide, message non envoyé</h3>
+              <p>Vos informations sont correctes, mais GlowCare est un site fictif sans service d'envoi : <strong>aucun message n'a été transmis</strong>.</p>
+            </div>
+          </form>
+        </section>
+      </div>
     </div>
   </main>
 
