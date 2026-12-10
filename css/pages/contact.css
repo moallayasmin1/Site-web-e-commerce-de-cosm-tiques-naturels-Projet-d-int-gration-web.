@@ -1,2 +1,80 @@
 /* Styles propres à la page « contact ». Propriétaire : Islem.
-   Utiliser uniquement les tokens sémantiques et des classes BEM (voir docs/CONVENTIONS.md). */
+   Utiliser uniquement les tokens sémantiques et des classes BEM (voir docs/CONVENTIONS.md).
+   Le formulaire lui-même utilise les composants existants : .form, .form-field, .button (form.css, button.css). */
+
+.contact__header {
+  display: grid;
+  gap: var(--space-3);
+  margin-block-end: var(--space-5);
+}
+
+.contact__title { font-size: var(--text-3xl); }
+
+.contact__intro {
+  max-inline-size: 40rem;
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}
+
+/* Mobile : une colonne. Desktop : informations à gauche, formulaire à droite. */
+.contact {
+  display: grid;
+  gap: var(--space-4);
+
+  @media (min-width: 64rem) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+    gap: var(--space-5);
+  }
+}
+
+.contact__aside,
+.contact__panel {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  @media (min-width: 48rem) {
+    padding: var(--space-5);
+  }
+}
+
+.contact__aside { background: var(--color-surface); }
+.contact__panel { background: var(--color-surface-raised); }
+
+.contact__subtitle { font-size: var(--text-xl); }
+
+.contact__required-note {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* Prénom et nom côte à côte dès qu'il y a la place */
+.contact__row {
+  display: grid;
+  gap: var(--space-4);
+
+  @media (min-width: 36rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Encart affiché après validation : dit clairement qu'aucun message n'a été envoyé */
+.contact__status {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-inline-start: 0.375rem solid var(--color-accent); /* décor : le sens est porté par le texte */
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.contact__status-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 700;
+}

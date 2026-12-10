@@ -7,7 +7,44 @@
     "unit": "TND",
     "image": "../assets/images/serum-vitamine-c.webp",
     "shortDescription": "Illumine le teint et lisse le grain de peau grâce à la vitamine C d'origine naturelle.",
-    "description": "Formulé à base d'hydrolat de fleur d'oranger bio et d'extrait d'acérola riche en vitamine C naturelle, ce sérum léger redonne de l'éclat aux peaux ternes sans effet collant."
+    "description": "Formulé à base d'hydrolat de fleur d'oranger bio et d'extrait d'acérola riche en vitamine C naturelle, ce sérum léger redonne de l'éclat aux peaux ternes sans effet collant.",
+    "ingredients": [
+      "Eau de fleur d'oranger bio (hydrolat)",
+      "Extrait d'acérola (source naturelle de vitamine C)",
+      "Glycérine végétale",
+      "Huile essentielle de néroli",
+      "Gomme de xanthane (texturant d'origine naturelle)",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Nettoyer et sécher le visage.",
+      "Déposer 3 à 4 gouttes dans la paume, puis appliquer sur le visage et le cou en tapotant.",
+      "Laisser pénétrer avant la crème de soin.",
+      "Utiliser le matin et/ou le soir. En journée, compléter avec une protection solaire."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "30 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Sérum fluide, non collant"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Flacon en verre avec pipette"
+      },
+      {
+        "label": "Type de peau",
+        "value": "Normales à ternes"
+      }
+    ],
+    "benefits": [
+      "Aide à raviver l'éclat d'un teint terne",
+      "Affine visuellement le grain de peau",
+      "Pénètre vite, sans film gras"
+    ]
   },
   {
     "id": "serum-acide-hyaluronique-rose",
@@ -17,7 +54,44 @@
     "unit": "TND",
     "image": "../assets/images/serum-rose.jpg",
     "shortDescription": "Repulpe intensément et maintient l'hydratation tout au long de la journée.",
-    "description": "Un concentré d'acide hyaluronique botanique et d'eau florale de rose de Damas pour apaiser les tiraillements et restaurer la souplesse cutanée."
+    "description": "Un concentré d'acide hyaluronique botanique et d'eau florale de rose de Damas pour apaiser les tiraillements et restaurer la souplesse cutanée.",
+    "ingredients": [
+      "Eau florale de rose de Damas",
+      "Acide hyaluronique d'origine végétale",
+      "Glycérine végétale",
+      "Panthénol (provitamine B5)",
+      "Extrait de pétales de rose",
+      "Gomme de xanthane (texturant d'origine naturelle)"
+    ],
+    "usage": [
+      "Appliquer sur une peau propre, légèrement humide.",
+      "Déposer 2 à 3 pressions de pompe sur le visage et le cou.",
+      "Lisser du bout des doigts, sans frotter.",
+      "Poursuivre avec une crème. Utiliser matin et soir."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "30 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Gel-sérum léger"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Flacon avec pompe airless"
+      },
+      {
+        "label": "Type de peau",
+        "value": "Toutes, y compris déshydratées"
+      }
+    ],
+    "benefits": [
+      "Apporte une sensation de peau repulpée et confortable",
+      "Aide à maintenir l'hydratation tout au long de la journée",
+      "Parfum délicat de rose, sans parfum de synthèse"
+    ]
   },
   {
     "id": "creme-riche-karite-calendula",
@@ -27,7 +101,44 @@
     "unit": "TND",
     "image": "../assets/images/creme-karite.webp",
     "shortDescription": "Nourrit en profondeur et apaise les peaux sèches à sensibles.",
-    "description": "Enrichie en beurre de karité non raffiné issu du commerce équitable et en macérât huileux de calendula, cette crème enveloppe la peau d'un confort durable."
+    "description": "Enrichie en beurre de karité non raffiné issu du commerce équitable et en macérât huileux de calendula, cette crème enveloppe la peau d'un confort durable.",
+    "ingredients": [
+      "Beurre de karité bio non raffiné",
+      "Macérât huileux de calendula",
+      "Huile d'amande douce",
+      "Eau d'hamamélis",
+      "Cire d'abeille",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Prélever une noisette de crème avec la spatule fournie.",
+      "Réchauffer entre les doigts, puis appliquer sur le visage et le cou par massages circulaires.",
+      "Utiliser matin et/ou soir, de préférence sur peau propre.",
+      "Éviter le contour immédiat des yeux."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "50 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Crème riche et enveloppante"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Pot en verre avec spatule"
+      },
+      {
+        "label": "Type de peau",
+        "value": "Sèches à sensibles"
+      }
+    ],
+    "benefits": [
+      "Nourrit et protège les peaux sèches",
+      "Procure un confort qui dure toute la journée",
+      "Karité issu du commerce équitable"
+    ]
   },
   {
     "id": "gel-creme-the-vert-aloevera",
@@ -37,7 +148,44 @@
     "unit": "TND",
     "image": "../assets/images/creme-aloe.avif",
     "shortDescription": "Hydrate avec fraîcheur et rééquilibre les peaux mixtes.",
-    "description": "Sa texture gel-crème aérienne associe le jus d'aloe vera frais au thé vert antioxydant pour hydrater sans alourdir."
+    "description": "Sa texture gel-crème aérienne associe le jus d'aloe vera frais au thé vert antioxydant pour hydrater sans alourdir.",
+    "ingredients": [
+      "Jus d'aloe vera bio",
+      "Extrait de thé vert",
+      "Glycérine végétale",
+      "Huile de jojoba",
+      "Gomme de xanthane (texturant d'origine naturelle)",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Appliquer matin et soir sur peau propre.",
+      "Déposer une petite noisette sur le visage et le cou.",
+      "Étaler du centre vers l'extérieur jusqu'à absorption complète.",
+      "Se conserve à l'abri de la chaleur ; une application fraîche est agréable en été."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "50 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Gel-crème aérien, effet fraîcheur"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Tube souple"
+      },
+      {
+        "label": "Type de peau",
+        "value": "Mixtes à normales"
+      }
+    ],
+    "benefits": [
+      "Hydrate sans alourdir",
+      "Aide à rééquilibrer l'aspect des peaux mixtes",
+      "Fini matifiant doux, sans effet gras"
+    ]
   },
   {
     "id": "huile-seche-argan-amande",
@@ -47,7 +195,42 @@
     "unit": "TND",
     "image": "../assets/images/huile-corps.avif",
     "shortDescription": "Satine la peau et prévient le dessèchement après la douche.",
-    "description": "Un élixir végétal pressé à froid associant l'huile d'argan et l'huile d'amande douce pour laisser la peau souple, douce et délicatement parfumée."
+    "description": "Un élixir végétal pressé à froid associant l'huile d'argan et l'huile d'amande douce pour laisser la peau souple, douce et délicatement parfumée.",
+    "ingredients": [
+      "Huile d'argan bio pressée à froid",
+      "Huile d'amande douce",
+      "Huile essentielle de géranium rosat",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Vaporiser à environ 15 cm de la peau, sur peau propre et encore légèrement humide après la douche.",
+      "Masser jusqu'à absorption.",
+      "Peut aussi s'appliquer sur les pointes des cheveux, en très petite quantité.",
+      "Éviter de projeter vers le visage."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "100 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Huile sèche, fini satiné"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Flacon en verre avec spray"
+      },
+      {
+        "label": "Parfum",
+        "value": "Géranium rosat, délicat"
+      }
+    ],
+    "benefits": [
+      "Pénètre rapidement sans laisser de film gras",
+      "Aide à limiter la sensation de dessèchement après la douche",
+      "Laisse la peau douce et délicatement parfumée"
+    ]
   },
   {
     "id": "baume-fondant-miel-avoine",
@@ -57,7 +240,44 @@
     "unit": "TND",
     "image": "../assets/images/baume-corps.avif",
     "shortDescription": "Répare les zones rugueuses et calme les sensations d'inconfort.",
-    "description": "Un baume onctueux au miel doux et à l'avoine colloïdale conçu pour réconforter les peaux sèches, notamment sur les coudes, jambes et mains."
+    "description": "Un baume onctueux au miel doux et à l'avoine colloïdale conçu pour réconforter les peaux sèches, notamment sur les coudes, jambes et mains.",
+    "ingredients": [
+      "Avoine colloïdale",
+      "Miel bio",
+      "Beurre de karité bio",
+      "Huile de tournesol",
+      "Cire d'abeille",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Prélever une petite quantité de baume avec les doigts.",
+      "Réchauffer entre les paumes jusqu'à ce qu'il fonde.",
+      "Masser sur les zones sèches : coudes, jambes, mains.",
+      "Appliquer une à deux fois par jour, selon le besoin."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "100 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Baume onctueux qui fond au contact de la peau"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Pot en aluminium"
+      },
+      {
+        "label": "Type de peau",
+        "value": "Sèches"
+      }
+    ],
+    "benefits": [
+      "Réconforte les zones rugueuses",
+      "Nourrit en profondeur",
+      "Formule courte, d'origine naturelle"
+    ]
   },
   {
     "id": "huile-capillaire-romarin-ricin",
@@ -67,7 +287,43 @@
     "unit": "TND",
     "image": "../assets/images/huile-cheveux.avif",
     "shortDescription": "Fortifie les longueurs et stimule la vitalité du cuir chevelu.",
-    "description": "Soin pré-shampoing ou bain d'huile associant l'huile de ricin et l'huile essentielle de romarin pour apporter force et brillance aux cheveux fragilisés."
+    "description": "Soin pré-shampoing ou bain d'huile associant l'huile de ricin et l'huile essentielle de romarin pour apporter force et brillance aux cheveux fragilisés.",
+    "ingredients": [
+      "Huile de ricin bio",
+      "Huile d'olive",
+      "Huile de jojoba",
+      "Huile essentielle de romarin à cinéole",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Avant le shampoing, appliquer l'huile sur les longueurs et en massage doux sur le cuir chevelu.",
+      "Laisser poser 30 minutes (ou toute une nuit sous un foulard).",
+      "Shampouiner ensuite, en renouvelant si besoin.",
+      "Utiliser une fois par semaine. Ne pas utiliser si vous êtes enceinte, sans avis médical (huile essentielle)."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "100 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Huile végétale épaisse"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Flacon en verre teinté avec pipette"
+      },
+      {
+        "label": "Utilisation",
+        "value": "Soin pré-shampoing"
+      }
+    ],
+    "benefits": [
+      "Nourrit les longueurs fragilisées",
+      "Apporte force apparente et brillance",
+      "Masser le cuir chevelu procure une sensation de bien-être"
+    ]
   },
   {
     "id": "masque-capillaire-karite-brocoli",
@@ -77,6 +333,43 @@
     "unit": "TND",
     "image": "../assets/images/masque-cheveux.avif",
     "shortDescription": "Démêle, discipline les frisottis et redonne de la brillance naturelle.",
-    "description": "Alternative naturelle aux silicones, l'huile de graines de brocoli et le karité gainent la fibre capillaire et facilitent le coiffage."
+    "description": "Alternative naturelle aux silicones, l'huile de graines de brocoli et le karité gainent la fibre capillaire et facilitent le coiffage.",
+    "ingredients": [
+      "Beurre de karité bio",
+      "Huile de graines de brocoli",
+      "Aloe vera bio",
+      "Huile de coco",
+      "Glycérine végétale",
+      "Tocophérol (vitamine E naturelle)"
+    ],
+    "usage": [
+      "Après le shampoing, essorer les cheveux.",
+      "Répartir le masque des longueurs aux pointes, puis démêler avec un peigne à larges dents.",
+      "Laisser poser 5 à 10 minutes.",
+      "Bien rincer à l'eau tiède. Utiliser une à deux fois par semaine."
+    ],
+    "features": [
+      {
+        "label": "Format",
+        "value": "200 ml"
+      },
+      {
+        "label": "Texture",
+        "value": "Crème épaisse, fondante"
+      },
+      {
+        "label": "Conditionnement",
+        "value": "Pot en verre"
+      },
+      {
+        "label": "Type de cheveux",
+        "value": "Secs, bouclés ou frisés"
+      }
+    ],
+    "benefits": [
+      "Facilite le démêlage et le coiffage",
+      "Aide à discipliner les frisottis",
+      "Alternative d'origine naturelle aux silicones"
+    ]
   }
 ]
