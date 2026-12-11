@@ -43,16 +43,63 @@
   </header>
 
   <main id="contenu" tabindex="-1">
-    <div class="container section">
-      <h1>À propos</h1>
-      <!-- Yasmin : remplacer ce bloc par le contenu de la page. Contenu attendu :
-        <li>Histoire</li>
-        <li>Valeurs</li>
-        <li>Engagement environnemental</li>
-        <li>Présentation de la marque</li>
-      -->
-      <p>Page en cours de développement.</p>
-    </div>
+    <section class="section section--surface" aria-labelledby="about-title">
+      <div class="container about-text stack text-center">
+        <h1 id="about-title">À propos de GlowCare</h1>
+        <p class="about-text__lead">Une marque fictive qui défend des soins simples, doux et d'origine naturelle.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-story-title">
+      <div class="container about-split">
+        <div class="stack">
+          <h2 id="about-story-title">Notre histoire</h2>
+          <p>GlowCare est née d'une idée simple : prendre soin de sa peau ne devrait pas demander de déchiffrer des étiquettes interminables.</p>
+          <p>Nous avons imaginé une petite gamme autour d'ingrédients connus : le karité, l'argan, l'aloe vera, la rose ou encore le romarin.</p>
+        </div>
+        <img class="about-split__image" src="../assets/images/creme-karite.webp" width="750" height="750" alt="Crème au karité GlowCare" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="about-values-title">
+      <div class="container stack">
+        <h2 id="about-values-title">Nos valeurs</h2>
+        <ul class="grid about-values">
+          <li class="about-value">
+            <h3 class="about-value__title">Simplicité</h3>
+            <p class="about-value__text">Des formules courtes et des gestes faciles à adopter.</p>
+          </li>
+          <li class="about-value">
+            <h3 class="about-value__title">Honnêteté</h3>
+            <p class="about-value__text">Des ingrédients annoncés clairement, sans promesses médicales.</p>
+          </li>
+          <li class="about-value">
+            <h3 class="about-value__title">Respect</h3>
+            <p class="about-value__text">De la peau, des personnes et de la nature.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-eco-title">
+      <div class="container about-text stack">
+        <h2 id="about-eco-title">Notre engagement environnemental</h2>
+        <p>Notre démarche vise à limiter l'impact de chaque soin :</p>
+        <ul class="about-text__list">
+          <li>privilégier le verre et l'aluminium quand le produit le permet ;</li>
+          <li>réduire les emballages superflus ;</li>
+          <li>choisir des matières premières d'origine végétale ou naturelle.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="about-brand-title">
+      <div class="container about-text stack text-center">
+        <h2 id="about-brand-title">La marque</h2>
+        <p>GlowCare propose des sérums, des crèmes, des soins pour le corps et pour les cheveux. C'est un projet universitaire : aucun achat n'est possible.</p>
+        <p><a class="button" href="catalogue.html">Découvrir la boutique</a></p>
+      </div>
+    </section>
   </main>
 
   <!-- ===== PIED DE PAGE COMMUN : à copier à l'identique dans les 5 pages ===== -->

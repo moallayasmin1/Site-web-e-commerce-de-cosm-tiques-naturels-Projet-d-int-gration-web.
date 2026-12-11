@@ -1,2 +1,48 @@
 /* Styles propres à la page « about ». Propriétaire : Yasmin.
    Utiliser uniquement les tokens sémantiques et des classes BEM (voir docs/CONVENTIONS.md). */
+
+.about-text { max-inline-size: 45rem; }
+
+.about-text__lead {
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.about-text__list {
+  display: grid;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-4);
+  list-style: disc;
+}
+
+.about-split {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+
+  @media (min-width: 48rem) {
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.about-split__image {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.about-values {
+  padding: 0;
+  list-style: none;
+}
+
+.about-value {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+}
+
+.about-value__title { font-size: var(--text-xl); }
