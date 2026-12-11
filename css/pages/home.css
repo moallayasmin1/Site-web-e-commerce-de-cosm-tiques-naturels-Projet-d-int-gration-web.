@@ -1,2 +1,103 @@
 /* Styles propres à la page « home ». Propriétaire : Yasmin.
    Utiliser uniquement les tokens sémantiques et des classes BEM (voir docs/CONVENTIONS.md). */
+
+.home-hero {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+
+  @media (min-width: 48rem) {
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.home-hero__content {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.home-hero__lead {
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.home-hero__image {
+  inline-size: 100%;
+  max-inline-size: 26rem;
+  block-size: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  justify-self: center;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.home-actions--center { justify-content: center; }
+
+.home-intro { max-inline-size: 45rem; }
+
+.home-list {
+  padding: 0;
+  list-style: none;
+}
+
+.home-product {
+  position: relative;
+  overflow: clip;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-sm);
+
+  &:hover,
+  &:focus-within { box-shadow: var(--shadow-md); }
+}
+
+.home-product__image {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.home-product__body {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.home-product__category {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.home-product__title { font-size: var(--text-lg); }
+
+.home-product__link {
+  color: var(--color-text);
+  text-decoration: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+}
+
+.home-product__price { font-weight: 700; }
+
+.home-tile {
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+}
+
+.home-tile__title { font-size: var(--text-xl); }

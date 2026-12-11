@@ -43,18 +43,121 @@
   </header>
 
   <main id="contenu" tabindex="-1">
-    <div class="container section">
-      <h1>Accueil</h1>
-      <!-- Yasmin : remplacer ce bloc par le contenu de la page. Contenu attendu :
-        <li>Hero</li>
-        <li>Présentation</li>
-        <li>Produits populaires</li>
-        <li>Catégories</li>
-        <li>Avantages</li>
-        <li>Appels à l'action</li>
-      -->
-      <p>Page en cours de développement.</p>
-    </div>
+    <section class="section section--surface" aria-labelledby="home-title">
+      <div class="container home-hero">
+        <div class="home-hero__content">
+          <h1 id="home-title">La douceur du naturel, chaque jour</h1>
+          <p class="home-hero__lead">Des soins pour le visage, le corps et les cheveux, à base d'ingrédients d'origine naturelle.</p>
+          <div class="home-actions">
+            <a class="button" href="pages/catalogue.html">Découvrir la boutique</a>
+            <a class="button button--secondary" href="pages/about.html">Notre histoire</a>
+          </div>
+        </div>
+        <img class="home-hero__image" src="assets/images/serum-rose.jpg" width="1079" height="1458" alt="Sérum hydratant GlowCare à la rose">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="home-intro-title">
+      <div class="container home-intro stack text-center">
+        <h2 id="home-intro-title">Qui est GlowCare ?</h2>
+        <p>GlowCare est une marque fictive de cosmétiques naturels. Nous imaginons des formules courtes et lisibles, pour savoir ce que l'on met sur sa peau.</p>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="home-popular-title">
+      <div class="container stack">
+        <h2 id="home-popular-title">Produits populaires</h2>
+        <ul class="grid home-list" style="--grid-min: 14rem">
+          <li class="home-product">
+            <img class="home-product__image" src="assets/images/serum-vitamine-c.webp" width="400" height="500" alt="" loading="lazy">
+            <div class="home-product__body">
+              <p class="home-product__category">Sérums</p>
+              <h3 class="home-product__title"><a class="home-product__link" href="pages/detail.html?id=serum-eclat-vitamine-c">Sérum Éclat Vitamine C &amp; Néroli</a></h3>
+              <p class="home-product__price">48,00 TND</p>
+            </div>
+          </li>
+          <li class="home-product">
+            <img class="home-product__image" src="assets/images/creme-karite.webp" width="400" height="500" alt="" loading="lazy">
+            <div class="home-product__body">
+              <p class="home-product__category">Crèmes</p>
+              <h3 class="home-product__title"><a class="home-product__link" href="pages/detail.html?id=creme-riche-karite-calendula">Crème Riche Karité Bio &amp; Calendula</a></h3>
+              <p class="home-product__price">39,00 TND</p>
+            </div>
+          </li>
+          <li class="home-product">
+            <img class="home-product__image" src="assets/images/huile-corps.avif" width="400" height="500" alt="" loading="lazy">
+            <div class="home-product__body">
+              <p class="home-product__category">Corps</p>
+              <h3 class="home-product__title"><a class="home-product__link" href="pages/detail.html?id=huile-seche-argan-amande">Huile Sèche Corps Argan &amp; Amande Douce</a></h3>
+              <p class="home-product__price">44,00 TND</p>
+            </div>
+          </li>
+          <li class="home-product">
+            <img class="home-product__image" src="assets/images/masque-cheveux.avif" width="400" height="500" alt="" loading="lazy">
+            <div class="home-product__body">
+              <p class="home-product__category">Cheveux</p>
+              <h3 class="home-product__title"><a class="home-product__link" href="pages/detail.html?id=masque-capillaire-karite-brocoli">Masque Nourrissant Karité &amp; Huile de Brocoli</a></h3>
+              <p class="home-product__price">38,00 TND</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="home-categories-title">
+      <div class="container stack">
+        <h2 id="home-categories-title">Nos catégories</h2>
+        <ul class="grid home-list" style="--grid-min: 14rem">
+          <li class="home-tile">
+            <h3 class="home-tile__title">Sérums</h3>
+            <p class="home-tile__text">Éclat et hydratation pour le visage.</p>
+          </li>
+          <li class="home-tile">
+            <h3 class="home-tile__title">Crèmes</h3>
+            <p class="home-tile__text">Confort pour les peaux sèches ou mixtes.</p>
+          </li>
+          <li class="home-tile">
+            <h3 class="home-tile__title">Corps</h3>
+            <p class="home-tile__text">Huile et baume pour une peau douce.</p>
+          </li>
+          <li class="home-tile">
+            <h3 class="home-tile__title">Cheveux</h3>
+            <p class="home-tile__text">Soins nourrissants pour les longueurs.</p>
+          </li>
+        </ul>
+        <p><a href="pages/catalogue.html">Voir tous les produits</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="home-benefits-title">
+      <div class="container stack">
+        <h2 id="home-benefits-title">Nos avantages</h2>
+        <ul class="grid home-list">
+          <li class="home-tile">
+            <h3 class="home-tile__title">Origine naturelle</h3>
+            <p class="home-tile__text">Des plantes, des huiles et des beurres végétaux au cœur de chaque soin.</p>
+          </li>
+          <li class="home-tile">
+            <h3 class="home-tile__title">Transparence</h3>
+            <p class="home-tile__text">La liste des ingrédients figure sur chaque fiche produit.</p>
+          </li>
+          <li class="home-tile">
+            <h3 class="home-tile__title">Pour chaque besoin</h3>
+            <p class="home-tile__text">Des textures adaptées au visage, au corps et aux cheveux.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="home-cta-title">
+      <div class="container stack text-center">
+        <h2 id="home-cta-title">Une question sur nos soins ?</h2>
+        <div class="home-actions home-actions--center">
+          <a class="button" href="pages/contact.html">Nous contacter</a>
+          <a class="button button--secondary" href="pages/catalogue.html">Parcourir la boutique</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ===== PIED DE PAGE COMMUN : à copier à l'identique dans les 5 pages ===== -->
